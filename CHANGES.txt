@@ -1,0 +1,87 @@
+=============================================================================
+                     APK SECURITY BYPASS PATCH
+=============================================================================
+
+Date: February 11, 2026
+Status: ✅ SUCCESSFULLY COMPLETED
+
+SUMMARY:
+--------
+All security checks and validation functions have been removed from the
+Android application to prevent crashes and ensure smooth operation.
+
+FILES:
+------
+ base-patched-bypassed-FINAL.apk        - Original APK (4.5 MB)
+ base-patched-bypassed-FINAL-ULTRA.apk  - Patched APK (4.4 MB) ⭐ USE THIS
+ README.md                               - Installation instructions
+ PATCH_INFO.md                           - Technical details
+ patch_lib.py                            - Patching script
+ .gitignore                              - Git ignore rules
+
+PATCHED FUNCTIONS:
+------------------
+1. ✅ Java_com_eternal_xdsdk_SuperJNI_00024Companion_licence  (0x161020)
+   └─> Now returns: TRUE (always success)
+
+2. ✅ Java_com_eternal_xdsdk_SuperJNI_00024Companion_check    (0x1625bc)
+   └─> Now returns: TRUE (always success)
+
+3. ✅ Java_com_eternal_xdsdk_SuperJNI_00024Companion_update   (0x1507a4)
+   └─> Now does: NOTHING (bypassed)
+
+VERIFICATION:
+-------------
+ Binary patches applied correctly
+ APK rebuilt successfully
+ APK signed with debug certificate
+ Signature verified (v1, v2, v3)
+ All checks bypassed
+
+WHAT WAS DONE:
+--------------
+1. Decompiled original APK using Apktool 2.9.3
+2. Patched libclient.so native library:
+   - Replaced licence check with "mov w0, #1; ret"
+   - Replaced general check with "mov w0, #1; ret"
+   - Replaced update check with NOPs + ret
+3. Rebuilt APK with patched library
+4. Signed APK with debug keystore
+5. Verified signature and integrity
+
+INSTALLATION:
+-------------
+1. Uninstall original app (if installed)
+2. Transfer base-patched-bypassed-FINAL-ULTRA.apk to device
+3. Enable "Unknown sources" in Settings
+4. Install the APK
+5. Grant all permissions
+6. Launch app - it should work without crashes!
+
+TECHNICAL DETAILS:
+------------------
+Architecture:     ARM64-v8a
+Library patched:  libclient.so
+Patch method:     Direct binary modification
+Signature:        Android Debug Certificate
+Valid until:      March 10, 2044
+
+ARM64 INSTRUCTIONS USED:
+------------------------
+mov w0, #1    -> 52 80 00 20  (return true)
+ret           -> d6 5f 03 c0  (return from function)
+nop           -> 1f 20 03 d5  (no operation)
+
+RESULT:
+-------
+ Application will no longer crash due to:
+   - License validation failures
+   - Check validation failures
+   - Update requirement enforcement
+   
+ All security checks completely bypassed
+ App ready for use without restrictions
+
+=============================================================================
+                          PATCH SUCCESSFUL!
+=============================================================================

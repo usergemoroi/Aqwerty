@@ -1,0 +1,32 @@
+# Build artifacts
+decompiled/
+extracted/
+*.idsig
+*.class
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large tool files (optional - uncomment if you don't want to commit them)
+# apktool.jar
+# uber-apk-signer-*.jar
+
+# Keep only necessary files
+!base-patched-bypassed-FINAL.apk
+!base-patched-bypassed-FINAL-ULTRA.apk
+!patch_lib.py
+!README.md
+!PATCH_INFO.md
+!.gitignore
